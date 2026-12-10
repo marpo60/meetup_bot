@@ -17,7 +17,9 @@ defmodule MeetupBot.Luma do
     # SREday + LLMday + PLATFORMday; hosts LLMday Montevideo; non-Uruguay events already dropped by the country filter
     "cal-cPvICdCwmTwqvT9",
     # Qubika; hosts Claude Meetup Montevideo
-    "cal-2Ohfq8XH8WCcBdT"
+    "cal-2Ohfq8XH8WCcBdT",
+    # OpenTable.uy
+    "cal-owdhNnmuZwsyA9a"
     # Add more calendar ids here, e.g. "cal-XXXXXXX" # Calendar Name
   ]
 
